@@ -13,11 +13,7 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<script>
-const bgs = ["./teto.png"];
-const randomBg = bgs[Math.floor(Math.random() * bgs.length)];
-document.documentElement.style.setProperty("--bg-img", `url("${randomBg}")`);
-</script>
+<script src="./js/background.js"></script>
 
 <header>
   <a href="#home" class="logo">
@@ -46,14 +42,14 @@ document.documentElement.style.setProperty("--bg-img", `url("${randomBg}")`);
         <p class="tagline">gmt+3</p>
       </div>
       <div class="hero-actions">
-        <a class="btn primary" href="#work">explore my work</a>
-        <a class="btn" href="https://discord.com/invite/Y43PwVsehS" target="_blank">discord server</a>
-        <a class="btn" href="https://github.com/adachiPPP" target="_blank">github profile</a>
-        <a class="btn" href="#socials">my socials</a>
-        <a class="btn" href="https://github.com/sponsors/adachiPPP" target="_blank">support ❤️</a>
-        <a class="btn" href="https://goog.adachip.dev/" target="_blank">Goog...</a>
-        <a class="btn" href="https://git.adachip.dev/" target="_blank">my git</a>
-        <a class="btn" href="https://chat.adachip.dev/" target"_blank">my chatting platform :3c</a>
+        <a class="mreow primary" href="#work">explore my work</a>
+        <a class="mreow" href="https://discord.gg/5U9JCF7JZR" target="_blank">discord server</a>
+        <a class="mreow" href="https://github.com/adachiPPP" target="_blank">github profile</a>
+        <a class="mreow" href="#socials">my socials</a>
+        <a class="mreow" href="https://github.com/sponsors/adachiPPP" target="_blank">support ❤️</a>
+        <a class="mreow" href="https://goog.adachip.dev/" target="_blank">Goog...</a>
+        <a class="mreow" href="https://git.adachip.dev/" target="_blank">my git</a>
+        <a class="mreow" href="https://chat.adachip.dev/" target"_blank">my chatting platform :3c</a>
       </div>
     </div>
   </div>
@@ -67,46 +63,52 @@ document.documentElement.style.setProperty("--bg-img", `url("${randomBg}")`);
   <div class="grid">
     <div class="card">
       <h3>kyon linux</h3>
-      <p>an independent arch based distribution built with a custom package manager named nya designed for accessibility and clean aesthetics</p>
-      <p><a href="https://adachippp.github.io/kyonlinux" target="_blank" class="btn">heres the website :3</a></p>
+      <p class="md">an independent **arch** based distribution built with a custom package manager named **nya**, designed for accessibility and clean aesthetics</p>
+      <p><a href="https://adachippp.github.io/kyonlinux" target="_blank" class="mreow">heres the website :3</a></p>
+    </div>
+    <div class="card">
+      <h3>kyonDE</h3>
+      <p class="md">-# *currently in heavy development*</p>
+      <p class="md">an alpha **wayland** compositor written in **Rust** with **Smithay**, with its own shell written in **Rust** too</p>
+      <p class="md">**Lua** configuration, a beginner-friendly settings app, optimisations and full customisability</p>
     </div>
     <div class="card">
       <h3>smol linux</h3>
-      <p>a minimal custom c init live environment tested and booted seamlessly inside qemu</p>
-      <p><small>currently not in serious development, the project got nuked and repos are hard to manage</small></p>
+      <p class="md">a minimal custom **C** init live environment tested and booted seamlessly inside **QEMU**</p>
+      <p class="md">-# *currently not in serious development, the project got nuked and repos are hard to manage*</p>
     </div>
     <div class="card">
       <h3>cat clicker</h3>
-      <p>a fun desktop clicker application written in rust using egui and packaged for arch linux</p>
-      <p><a href="https://github.com/adachiPPP/catclicker" target="_blank" class="btn">get the src/appimages :3</a></p>
+      <p class="md">a fun desktop clicker application written in **Rust** using **egui** and packaged for **Arch Linux**</p>
+      <p><a href="https://github.com/adachiPPP/catclicker" target="_blank" class="mreow">get the src/appimages :3</a></p>
     </div>
     <div class="card">
       <h3>plainwire rust desktop client</h3>
-      <p>a native desktop client for Plainwire, written in rust with (MY FAVORITE LANGUAGE I LOVE IT AAYAYYAAAHHHJBHJBHJBDVH) egui. and ts is not some weird ahhh tauri thing ITS A DAMN NATIVE APP.</p>
-      <p><a href="https://github.com/Plainwire-development/plainwire-desktop-rs" target="_blank" class="btn">get the src :3</a></p>
+      <p class="md">a native desktop client for **Plainwire**, written in **Rust** with (*MY FAVORITE LANGUAGE I LOVE IT AAYAYYAAAHHHJBHJBHJBDVH*) **egui**. and *ts is not some weird ahhh tauri thing, ITS A DAMN NATIVE APP.*</p>
+      <p><a href="https://github.com/Plainwire-development/plainwire-desktop-rs" target="_blank" class="mreow">get the src :3</a></p>
     </div>
     <div class="card">
       <h3>kittey (discord bot)</h3>
-      <p>a fun to use discord bot that has rp features, moderation tools, built in ai assistant and code execution (currently python and lua)</p>
-      <p><a href="https://discord.com/oauth2/authorize?client_id=1357771345408299208&integration_type=1&scope=applications.commands" target="_blank" class="btn">heres the user installation</a></p>
-      <p><a href="https://discord.com/oauth2/authorize?client_id=1357771345408299208&permissions=8&integration_type=0&scope=bot+applications.commands" target="_blank" class="btn">heres the guild/server installation</a></p>
+      <p class="md">a fun to use **Discord** bot that has rp features, moderation tools, built in **AI** assistant and code execution (currently **Python** and **Lua**)</p>
+      <p><a href="https://discord.com/oauth2/authorize?client_id=1357771345408299208&integration_type=1&scope=applications.commands" target="_blank" class="mreow">heres the user installation</a></p>
+      <p><a href="https://discord.com/oauth2/authorize?client_id=1357771345408299208&permissions=8&integration_type=0&scope=bot+applications.commands" target="_blank" class="mreow">heres the guild/server installation</a></p>
     </div>
     <div class="card">
         <h3>adachiOS</h3>
-        <p>a small silly operating system from scratch that has no absolute usage other than to do silly crap</p>
-        <p><a href="https://github.com/adachiPPP/adachiOS" target="_blank" class="btn">here is the github repo :3</a></p>
+        <p class="md">a small silly operating system from scratch that has no absolute usage other than to do *silly crap*</p>
+        <p><a href="https://github.com/adachiPPP/adachiOS" target="_blank" class="mreow">here is the github repo :3</a></p>
     </div>
     <div class="card">
       <h3>my self-hosted git :3</h3>
-      <p>a forgejo instance i host myself. i keep it as open as possible, so feel free to sign up ;3</p>
-      <p><a href="https://git.adachip.dev/" target="_blank" class="btn">visit my forgejo :3</a></p>
+      <p class="md">a **Forgejo** instance i host myself. i keep it as open as possible, so feel free to sign up ;3</p>
+      <p><a href="https://git.adachip.dev/" target="_blank" class="mreow">visit my forgejo :3</a></p>
     </div>
     <div class="card">
       <h3>my chatting platform :3</h3>
-      <p>i made this platform as an alternative to other chatting platforms. its written in go and it is pretty fast!</p>
-      <p><a href="https://chat.adachip.dev/" target="blank" class="btn">here is the platform :3c</a></p>
-      <p><a href="https://git.adachip.dev/adachi/adachat" target="blank" class="btn">source on my git :3c</a></p>
-      <p><a href="https://github.com/adachiPPP/adachat" target="_blank" rel="noopener" class="btn">source on github :3</a></p>
+      <p class="md">i made this platform as an alternative to other chatting platforms. its written in **Go** and it is pretty fast!</p>
+      <p><a href="https://chat.adachip.dev/" target="blank" class="mreow">here is the platform :3c</a></p>
+      <p><a href="https://git.adachip.dev/adachi/adachat" target="blank" class="mreow">source on my git :3c</a></p>
+      <p><a href="https://github.com/adachiPPP/adachat" target="_blank" rel="noopener" class="mreow">source on github :3</a></p>
     </div>
   </div>
 </section>
@@ -119,71 +121,71 @@ document.documentElement.style.setProperty("--bg-img", `url("${randomBg}")`);
   <div class="grid">
     <div class="card">
       <h3>slopmarchy</h3>
-      <p>a website made to mock omarchy</p>
+      <p class="md">a website made to mock **omarchy**</p>
       <p><small>QML · @adachiPPP</small></p>
-      <p><a href="https://github.com/adachiPPP/slopmarchy" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://github.com/adachiPPP/slopmarchy" target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
     </div>
     <div class="card">
       <h3>gayfetch</h3>
-      <p>the gayest tiny system info thingy i made out of boredom</p>
+      <p class="md">the gayest tiny system info thingy i made out of *boredom*</p>
       <p><small>C · @adachiPPP</small></p>
-      <p><a href="https://github.com/adachiPPP/gayfetch" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://github.com/adachiPPP/gayfetch" target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
     </div>
     <div class="card">
       <h3>adachi</h3>
-      <p>just my silley website on the type of shit i do :3</p>
+      <p class="md">just my **silley** website on the type of shit i do :3</p>
       <p><small>HTML · @adachiPPP</small></p>
-      <p><a href="https://github.com/adachiPPP/adachi" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
-      <p><a href="https://adachip.dev" target="_blank" rel="noopener" class="btn">current website :3</a></p>
+      <p><a href="https://github.com/adachiPPP/adachi" target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
+      <p><a href="https://adachip.dev" target="_blank" rel="noopener" class="mreow">current website :3</a></p>
     </div>
     <div class="card">
       <h3>Goog...</h3>
-      <p>Goog...</p>
+      <p class="md">**Goog...**</p>
       <p><small>HTML · @adachiPPP</small></p>
-      <p><a href="https://github.com/adachiPPP/Goog..." target="_blank" rel="noopener" class="btn">view on github :3</a></p>
-      <p><a href="https://goog.adachip.dev" target="_blank" rel="noopener" class="btn">heres the site :3</a></p>
+      <p><a href="https://github.com/adachiPPP/Goog..." target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
+      <p><a href="https://goog.adachip.dev" target="_blank" rel="noopener" class="mreow">heres the site :3</a></p>
     </div>
     <div class="card">
       <h3>kyonlinux</h3>
-      <p>an indie arch based distro that focuses on ease of use for beginners</p>
+      <p class="md">an indie **arch** based distro that focuses on ease of use for beginners</p>
       <p><small>HTML · @adachiPPP</small></p>
-      <p><a href="https://github.com/adachiPPP/kyonlinux" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://github.com/adachiPPP/kyonlinux" target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
     </div>
     <div class="card">
       <h3>foot-kgp</h3>
-      <p>foot terminal forked with kitty graphics protocol</p>
+      <p class="md">**foot** terminal forked with **kitty graphics protocol**</p>
       <p><small>C · @adachiPPP</small></p>
-      <p><a href="https://github.com/adachiPPP/foot-kgp" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://github.com/adachiPPP/foot-kgp" target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
     </div>
     <div class="card">
       <h3>adachiOS</h3>
-      <p>a basic UEFI/BIOS tiny operating system completely written in assembly</p>
+      <p class="md">a basic **UEFI/BIOS** tiny operating system completely written in **assembly**</p>
       <p><small>Assembly · @adachiPPP</small></p>
-      <p><a href="https://github.com/adachiPPP/adachiOS" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://github.com/adachiPPP/adachiOS" target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
     </div>
     <div class="card">
       <h3>catclicker</h3>
-      <p>boredom on top</p>
+      <p class="md">*boredom on top*</p>
       <p><small>Rust · @adachiPPP</small></p>
-      <p><a href="https://github.com/adachiPPP/catclicker" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://github.com/adachiPPP/catclicker" target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
     </div>
     <div class="card">
       <h3>smol-linux</h3>
-      <p>A tiny busybox and musl based linux built from scratch that tries to stay as small as possible - webpage and releases</p>
+      <p class="md">a tiny **busybox** and **musl** based linux built from scratch that tries to stay as small as possible, webpage and releases</p>
       <p><small>HTML · @adachiPPP</small></p>
-      <p><a href="https://github.com/adachiPPP/smol-linux" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://github.com/adachiPPP/smol-linux" target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
     </div>
     <div class="card">
       <h3>sata_andagi</h3>
-      <p>A python (not html) game for bored people to spend their time with SATA ANDAGIIIII</p>
+      <p class="md">a **python** (not html) game for bored people to spend their time with **SATA ANDAGIIIII**</p>
       <p><small>HTML · @adachiPPP</small></p>
-      <p><a href="https://github.com/adachiPPP/sata_andagi" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://github.com/adachiPPP/sata_andagi" target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
     </div>
     <div class="card">
       <h3>nya</h3>
-      <p>a great alternative to arch&#x27;s package manager pacman with a lot of features and still lightweight and also cute</p>
+      <p class="md">a great alternative to arch's package manager **pacman** with a lot of features and still lightweight and also *cute*</p>
       <p><small>C · @kyonlinux</small></p>
-      <p><a href="https://github.com/kyonlinux/nya" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://github.com/kyonlinux/nya" target="_blank" rel="noopener" class="mreow">view on github :3</a></p>
     </div>
   </div>
 </section>
@@ -196,36 +198,36 @@ document.documentElement.style.setProperty("--bg-img", `url("${randomBg}")`);
   <div class="grid">
     <div class="card">
       <h3>linux</h3>
-      <p>honestly, i love linux. the environment it gives is really easy to use from a developer's perspective and the customisability... im more of a DIY person so i LOOOOVE linux.</p>
-      <p>my favorite distros are gentoo, fedora, arch and debian. i liked other distros such as nixOS, artix, mxlinux, antiX and a lot more but it didnt really suit me :P</p>
+      <p class="md">honestly, i love **Linux**. the environment it gives is really easy to use from a developer's perspective and the customisability... im more of a **DIY** person so i **LOOOOVE** linux.</p>
+      <p class="md">my favorite distros are **gentoo**, **fedora**, **arch** and **debian**. i liked other distros such as nixOS, artix, mxlinux, antiX and a lot more but it didnt really suit me :P</p>
     </div>
     <div class="card">
       <h3>programming</h3>
-      <p>coding relieves me, i spend hours on developing my package manager and distro. honestly? its like a game to me</p>
-      <p>my favorite language kiiiinda differs. mainly i like rust and C the most, lua, python for ai purposes and things that does not need to be fast (the reason why portage is not that great but not really bad neither).</p>
+      <p class="md">coding relieves me, i spend hours on developing my package manager and distro. honestly? its like a *game* to me</p>
+      <p class="md">my favorite language kiiiinda differs. mainly i like **Rust** and **C** the most, **Lua**, **Python** for ai purposes and things that does not need to be fast (the reason why portage is not that great but not really bad neither).</p>
     </div>
     <div class="card">
       <h3>music</h3>
-      <p>i usually listen to a lot of kinds of music such as jpop, vocaloid, breakcore and a ton more</p>
+      <p class="md">i usually listen to a lot of kinds of music such as **jpop**, **vocaloid**, **breakcore** and a ton more</p>
     </div>
     <div class="card">
       <h3>books/manga</h3>
-      <p>im not a fan of boring books BUT i love books that take me deep in its roots. manga is a whole different story for me, im litteraly addicted to manga. my favorite is assassination classroom and toilet-bound hanako-kun.</p>
+      <p class="md">im not a fan of boring books BUT i love books that take me deep in its roots. manga is a whole different story for me, im *litteraly addicted* to manga. my favorite is **assassination classroom** and **toilet-bound hanako-kun**.</p>
     </div>
     <div class="card">
       <h3>sleeping</h3>
-      <p>yes. sleeping.</p>
-      <p><small>need to hug a pillow too &gt;///&lt; </small></p>
+      <p class="md">yes. *sleeping*.</p>
+      <p class="md"><small class="md">*need to hug a pillow too &gt;///&lt;*</small></p>
     </div>
     <div class="card">
       <h3>anime</h3>
-      <p>u could prob guess that i like anime from my manga addiction :P</p>
-      <p>my favorite animes are haibane renmei, lucky star, the melancholy of haruhi suzumiya, danganronpa (also played the game) and assassination classroom.</p>
+      <p class="md">u could prob guess that i like **anime** from my manga addiction :P</p>
+      <p class="md">my favorite animes are **haibane renmei**, **lucky star**, **the melancholy of haruhi suzumiya**, **danganronpa** (also played the game) and **assassination classroom**.</p>
     </div>
     <div class="card">
       <h3>games :3</h3>
-      <p>i love playing games a lot, the ones that i most like are:</p>
-      <p>friday night funkin, needy streamer overload, supertux, any danganronpa game, yandere simulator, ddlc, miside, garry's mod, osu!; hatsune miku: project diva future tone, arcade future tone, mega mix+; minecraft, deltarune and undertale.</p>
+      <p class="md">i love playing games a lot, the ones that i most like are:</p>
+      <p class="md">**friday night funkin**, **needy streamer overload**, **supertux**, any **danganronpa** game, **yandere simulator**, **ddlc**, **miside**, **garry's mod**, **osu!**; hatsune miku: project diva future tone, arcade future tone, mega mix+; **minecraft**, **deltarune** and **undertale**.</p>
     </div>
   </div>
 </section>
@@ -238,14 +240,21 @@ document.documentElement.style.setProperty("--bg-img", `url("${randomBg}")`);
   <div class="grid">
     <div class="card">
       <h3>kyon linux overview</h3>
-      <p>kyon linux is an independent arch based distribution created with care featuring the custom nya package manager init options and a beautiful lightweight user experience check out the official repository and downloads to try it out</p>
-      <p><a href="https://adachiPPP.github.io/kyonlinux" target="_blank" class="btn">heres the website :3</a></p>
+      <p class="md">**kyon linux** is an independent **arch** based distribution created with care, featuring the custom **nya** package manager, init options and a beautiful lightweight user experience. check out the official repository and downloads to try it out</p>
+      <p class="md">**GUI** installation with a lot of customisable choices</p>
+      <p><a href="https://adachiPPP.github.io/kyonlinux" target="_blank" class="mreow">heres the website :3</a></p>
+    </div>
+    <div class="card">
+      <h3>kyonDE</h3>
+      <p class="md">-# *currently in heavy development*</p>
+      <p class="md">an alpha **wayland** compositor written in **Rust** with **Smithay**, with its own shell written in **Rust** too</p>
+      <p class="md">**Lua** configuration, a beginner-friendly settings app, optimisations and full customisability</p>
     </div>
     <div class="card">
       <h3>nya package manager</h3>
-      <p>nya package manager is here to completely replace yay and pacman from the root. pacman was never complete from my perspective, and needing an aur helper just to get packages from aur seemed pointless... so i just made my own! nya comes with a TON of features and its still lighter than pacman :3</p>
-      <p>nya supports pacman repos, arch user repository, its own recipe thingy called nya-hosts, nix and last but not least flatpak. its job is to combine everything in one package manager and its pretty easy to use too!</p>
-      <p><a href="https://github.com/adachiPPP/nya" target="_blank" class="btn">heres the github repo :3</a></p>
+      <p class="md">**nya** package manager is here to completely replace **yay** and **pacman** from the root. pacman was never complete from my perspective, and needing an aur helper just to get packages from aur seemed pointless... so i just made my own! **nya** comes with a TON of features and its still lighter than pacman :3</p>
+      <p class="md">**nya** supports **pacman** repos, **arch user repository**, its own recipe thingy called **nya-hosts**, **nix** and last but not least **flatpak**. its job is to combine everything in one package manager and its pretty easy to use too!</p>
+      <p><a href="https://github.com/adachiPPP/nya" target="_blank" class="mreow">heres the github repo :3</a></p>
     </div>
   </div>
 </section>
@@ -259,35 +268,15 @@ document.documentElement.style.setProperty("--bg-img", `url("${randomBg}")`);
   </p>
 </footer>
 
-<script>
-function updateScrollBackground() {
-  const scrollTop = window.scrollY;
-  const docHeight = document.documentElement.scrollHeight - window.innerHeight;
-  const progress = docHeight > 0 ? scrollTop / docHeight : 0;
-  document.documentElement.style.setProperty("--scroll-progress", progress);
-}
+<audio id="meow" src="./meow.mp3" preload="auto"></audio>
+<audio id="click" src="./click.mp3" preload="auto"></audio>
 
-window.addEventListener("scroll", updateScrollBackground, { passive: true });
-window.addEventListener("resize", updateScrollBackground);
-updateScrollBackground();
-</script>
+<a href="#home" class="mreow back-to-top" aria-label="back to top">↑</a>
 
-<script>
-document.querySelectorAll('.card, .btn, .logo img, .hero-avatar img').forEach(function(el){
-  if (el.classList.contains('btn') && el.closest('.card')) return;
-  el.addEventListener('mousemove', function(e){
-    const rect = el.getBoundingClientRect();
-    const x = (e.clientX - rect.left) / rect.width * 2 - 1;
-    const y = (e.clientY - rect.top) / rect.height * 2 - 1;
-    el.style.setProperty('--ry', (x * 9).toFixed(2) + 'deg');
-    el.style.setProperty('--rx', (-y * 9).toFixed(2) + 'deg');
-  });
-  el.addEventListener('mouseleave', function(){
-    el.style.setProperty('--ry', '0deg');
-    el.style.setProperty('--rx', '0deg');
-  });
-});
-</script>
+<script src="./js/markdown.js"></script>
+<script src="./js/scroll.js"></script>
+
+<script src="./js/effects.js"></script>
 
 </body>
 </html>
