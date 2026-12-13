@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>adachi's website</title>
 <meta name="description" content="adachi's website :3">
-<meta name="theme-color" content="#0b0e33">
+<meta name="theme-color" content="#0e1430">
 <link rel="icon" type="image/png" href="./pfp.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,7 +14,7 @@
 </head>
 <body>
 <script>
-const bgs = ["./bg.jpg"];
+const bgs = ["./teto.png"];
 const randomBg = bgs[Math.floor(Math.random() * bgs.length)];
 document.documentElement.style.setProperty("--bg-img", `url("${randomBg}")`);
 </script>
@@ -26,6 +26,7 @@ document.documentElement.style.setProperty("--bg-img", `url("${randomBg}")`);
   </a>
   <nav>
     <a href="#work">my work</a>
+    <a href="#repos">all my repos</a>
     <a href="#likes">the things i like</a>
     <a href="#distro">my linux distro (kyonlinux)</a>
   </nav>
@@ -96,15 +97,93 @@ document.documentElement.style.setProperty("--bg-img", `url("${randomBg}")`);
         <p><a href="https://github.com/adachiPPP/adachiOS" target="_blank" class="btn">here is the github repo :3</a></p>
     </div>
     <div class="card">
-      <h3>my git :3</h3>
-      <p>i made this git for fun actually, its based on gitea and i try to keep it open as much as possible. feel free to sign up ;3</p>
-      <p><a href="https://git.adachip.dev/" target="_blank" class="btn">here is the git link :3</a></p>
+      <h3>my self-hosted git :3</h3>
+      <p>a forgejo instance i host myself. i keep it as open as possible, so feel free to sign up ;3</p>
+      <p><a href="https://git.adachip.dev/" target="_blank" class="btn">visit my forgejo :3</a></p>
     </div>
     <div class="card">
       <h3>my chatting platform :3</h3>
       <p>i made this platform as an alternative to other chatting platforms. its written in go and it is pretty fast!</p>
       <p><a href="https://chat.adachip.dev/" target="blank" class="btn">here is the platform :3c</a></p>
-      <p><a href="https://git.adachip.dev/adachi/adachat" target="blank" class="btn">here is the src repo :3c</a></p>
+      <p><a href="https://git.adachip.dev/adachi/adachat" target="blank" class="btn">source on my git :3c</a></p>
+      <p><a href="https://github.com/adachiPPP/adachat" target="_blank" rel="noopener" class="btn">source on github :3</a></p>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<section id="repos">
+  <h2>all my repos :3</h2>
+  <p class="subtitle">every public project from <a href="https://github.com/adachiPPP" target="_blank" rel="noopener">@adachiPPP</a> and <a href="https://github.com/kyonlinux" target="_blank" rel="noopener">@kyonlinux</a></p>
+  <div class="grid">
+    <div class="card">
+      <h3>slopmarchy</h3>
+      <p>a website made to mock omarchy</p>
+      <p><small>QML · @adachiPPP</small></p>
+      <p><a href="https://github.com/adachiPPP/slopmarchy" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+    </div>
+    <div class="card">
+      <h3>gayfetch</h3>
+      <p>the gayest tiny system info thingy i made out of boredom</p>
+      <p><small>C · @adachiPPP</small></p>
+      <p><a href="https://github.com/adachiPPP/gayfetch" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+    </div>
+    <div class="card">
+      <h3>adachi</h3>
+      <p>just my silley website on the type of shit i do :3</p>
+      <p><small>HTML · @adachiPPP</small></p>
+      <p><a href="https://github.com/adachiPPP/adachi" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://adachip.dev" target="_blank" rel="noopener" class="btn">current website :3</a></p>
+    </div>
+    <div class="card">
+      <h3>Goog...</h3>
+      <p>Goog...</p>
+      <p><small>HTML · @adachiPPP</small></p>
+      <p><a href="https://github.com/adachiPPP/Goog..." target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+      <p><a href="https://goog.adachip.dev" target="_blank" rel="noopener" class="btn">heres the site :3</a></p>
+    </div>
+    <div class="card">
+      <h3>kyonlinux</h3>
+      <p>an indie arch based distro that focuses on ease of use for beginners</p>
+      <p><small>HTML · @adachiPPP</small></p>
+      <p><a href="https://github.com/adachiPPP/kyonlinux" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+    </div>
+    <div class="card">
+      <h3>foot-kgp</h3>
+      <p>foot terminal forked with kitty graphics protocol</p>
+      <p><small>C · @adachiPPP</small></p>
+      <p><a href="https://github.com/adachiPPP/foot-kgp" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+    </div>
+    <div class="card">
+      <h3>adachiOS</h3>
+      <p>a basic UEFI/BIOS tiny operating system completely written in assembly</p>
+      <p><small>Assembly · @adachiPPP</small></p>
+      <p><a href="https://github.com/adachiPPP/adachiOS" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+    </div>
+    <div class="card">
+      <h3>catclicker</h3>
+      <p>boredom on top</p>
+      <p><small>Rust · @adachiPPP</small></p>
+      <p><a href="https://github.com/adachiPPP/catclicker" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+    </div>
+    <div class="card">
+      <h3>smol-linux</h3>
+      <p>A tiny busybox and musl based linux built from scratch that tries to stay as small as possible - webpage and releases</p>
+      <p><small>HTML · @adachiPPP</small></p>
+      <p><a href="https://github.com/adachiPPP/smol-linux" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+    </div>
+    <div class="card">
+      <h3>sata_andagi</h3>
+      <p>A python (not html) game for bored people to spend their time with SATA ANDAGIIIII</p>
+      <p><small>HTML · @adachiPPP</small></p>
+      <p><a href="https://github.com/adachiPPP/sata_andagi" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
+    </div>
+    <div class="card">
+      <h3>nya</h3>
+      <p>a great alternative to arch&#x27;s package manager pacman with a lot of features and still lightweight and also cute</p>
+      <p><small>C · @kyonlinux</small></p>
+      <p><a href="https://github.com/kyonlinux/nya" target="_blank" rel="noopener" class="btn">view on github :3</a></p>
     </div>
   </div>
 </section>
@@ -191,6 +270,23 @@ function updateScrollBackground() {
 window.addEventListener("scroll", updateScrollBackground, { passive: true });
 window.addEventListener("resize", updateScrollBackground);
 updateScrollBackground();
+</script>
+
+<script>
+document.querySelectorAll('.card, .btn, .logo img, .hero-avatar img').forEach(function(el){
+  if (el.classList.contains('btn') && el.closest('.card')) return;
+  el.addEventListener('mousemove', function(e){
+    const rect = el.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width * 2 - 1;
+    const y = (e.clientY - rect.top) / rect.height * 2 - 1;
+    el.style.setProperty('--ry', (x * 9).toFixed(2) + 'deg');
+    el.style.setProperty('--rx', (-y * 9).toFixed(2) + 'deg');
+  });
+  el.addEventListener('mouseleave', function(){
+    el.style.setProperty('--ry', '0deg');
+    el.style.setProperty('--rx', '0deg');
+  });
+});
 </script>
 
 </body>
